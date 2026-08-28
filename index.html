@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #2c3e50;
+      --muted: #7f8c8d;
+      --primary: #4a90d9;
+      --border: #e8eaf0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* 顶部个人信息 */
+    .hero {
+      text-align: center;
+      padding: 40px 0;
+    }
+
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4a90d9, #7c4ad9);
+      color: #fff;
+      font-size: 48px;
+      line-height: 120px;
+      margin: 0 auto 20px;
+      user-select: none;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .hero .tagline {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    /* 卡片通用样式 */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* 技能标签 */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: #eef4fb;
+      color: var(--primary);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    /* 联系方式 */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+      color: var(--text);
+    }
+
+    .contact-item a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-item .icon {
+      width: 24px;
+      text-align: center;
+    }
+
+    /* 页脚 */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 个人信息 -->
+    <header class="hero">
+      <div class="avatar">我</div>
+      <h1>你好，我是张三</h1>
+      <p class="tagline">前端开发工程师 · 热爱创造与分享</p>
+    </header>
+
+    <!-- 关于我 -->
+    <section class="card">
+      <h2>关于我</h2>
+      <p>
+        我是一名热爱技术的前端开发工程师，专注于构建简洁、易用的网页应用。
+        工作之余喜欢阅读、摄影和探索新技术，相信持续学习是成长的最好方式。
+      </p>
+    </section>
+
+    <!-- 技能 -->
+    <section class="card">
+      <h2>技能</h2>
+      <div class="skills">
+        <span class="skill">HTML / CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Vue</span>
+        <span class="skill">React</span>
+        <span class="skill">Node.js</span>
+        <span class="skill">Git</span>
+      </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="card">
+      <h2>联系方式</h2>
+      <div class="contact-item">
+        <span class="icon">📧</span>
+        <span>邮箱：</span>
+        <a href="mailto:example@example.com">example@example.com</a>
+      </div>
+      <div class="contact-item">
+        <span class="icon">💻</span>
+        <span>GitHub：</span>
+        <a href="https://github.com/yourname" target="_blank">github.com/yourname</a>
+      </div>
+      <div class="contact-item">
+        <span class="icon">🌐</span>
+        <span>博客：</span>
+        <a href="https://yourblog.com" target="_blank">yourblog.com</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 张三 · 用心生活，认真代码
+    </footer>
+  </div>
+</body>
+</html>
